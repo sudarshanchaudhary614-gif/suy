@@ -1,0 +1,48 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url('https://images.unsplash.com/photo-1615966650071-855b15f29ad1?auto=format&fit=crop&w=1470&q=80') center/cover no-repeat;
+  color: white;
+  overflow: hidden;
+  position: relative;
+}
+
+.container {
+  text-align: center;
+  z-index: 2;
+  background: rgba(0,0,0,0.5);
+  padding: 30px;
+  border-radius: 15px;
+}
+
+h1 { font-size: 3em; margin-bottom: 10px; }
+p { font-size: 1.2em; margin-bottom: 20px; }
+
+button {
+  font-size: 1.2em;
+  padding: 10px 20px;
+  margin: 0 10px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+#yesBtn { background: #ff6b81; color: white; }
+#noBtn { background: white; color: #ff6b81; }
+
+.hearts { position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; }
+.heart {
+  position: absolute;
+  color: rgba(255,255,255,0.8);
+  font-size: 20px;
+  animation: floatHearts 6s linear infinite;
+}
+
+@keyframes floatHearts {
+  0% { transform: translateY(0) scale(1); opacity: 1; }
+  100% { transform: translateY(-800px) scale(1.5); opacity: 0; }
+}
